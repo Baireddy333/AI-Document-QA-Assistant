@@ -1,0 +1,39 @@
+Company Handbook: Project Nova
+
+Overview
+Project Nova is an internal initiative launched in 2024 to modernize the customer
+support platform. The project is led by the Platform Engineering team and is
+sponsored by the VP of Customer Experience.
+
+Goals
+The primary goals of Project Nova are:
+1. Reduce average ticket resolution time from 48 hours to under 12 hours.
+2. Introduce a self-service knowledge base powered by semantic search.
+3. Migrate legacy ticketing data to a new cloud-native database.
+
+Timeline
+Phase 1 (Discovery) ran from January to March 2024 and focused on gathering
+requirements from support agents and customers. Phase 2 (Build) started in April
+2024 and is expected to run through December 2024. Phase 3 (Rollout) is planned
+for Q1 2025, with a phased regional rollout starting in North America.
+
+Team Structure
+The core team consists of 4 backend engineers, 2 frontend engineers, 1 data
+scientist, and 1 product manager. The data scientist is responsible for building
+and evaluating the semantic search and retrieval system that powers the
+knowledge base.
+
+Budget
+The approved budget for Project Nova is $1.2 million for fiscal year 2024,
+covering engineering salaries, cloud infrastructure costs, and third-party
+API usage for the language model layer.
+
+Risks
+Key risks identified by the team include potential delays in data migration due
+to legacy schema inconsistencies, and dependency on third-party LLM API uptime
+for the self-service knowledge base feature.
+
+Success Metrics
+Success will be measured by ticket resolution time, customer satisfaction (CSAT)
+scores, and the percentage of tickets deflected by the self-service knowledge
+base without needing a human agent.
