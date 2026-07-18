@@ -1,6 +1,5 @@
 # AI Document Q&A Assistant (RAG Pipeline)
 
-<<<<<<< HEAD
 A beginner-level **Retrieval-Augmented Generation (RAG)** pipeline built in Python
 with **LangChain**. It answers natural-language questions using your own set of
 `.txt` / `.pdf` documents by combining **semantic search (FAISS)** with an
