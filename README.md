@@ -191,5 +191,5 @@ streamlit run app.py
 
 ## Author
 
-Baireddy
->>>>>>> 6649595a0e59a671f02bfff50b42878a39457262
+"Baireddy"
+
